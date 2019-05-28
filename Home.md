@@ -4,7 +4,8 @@
 
 * [1. utils辅助函数](https://github.com/wusfen/vm/wiki/1.-utils辅助函数)
 * [2. vnode虚拟dom](https://github.com/wusfen/vm/wiki/2.-vnode虚拟dom)
-* parse解析
+* [3. parse解析](https://github.com/wusfen/vm/wiki/3.-parse解析)
+* 以下待续~
 * compile编译
 * dom diff算法
 * 双向绑定之model到view
