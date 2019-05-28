@@ -1,4 +1,6 @@
-# 从零实现轻量mvvm框架兼容ie
+# 从零实现轻量mvvm框架兼容ie6
+
+重写一个更轻量的vue
 
 * [1. utils辅助函数](https://github.com/wusfen/vm/wiki/1.-utils辅助函数)
 * [2. vnode虚拟dom](https://github.com/wusfen/vm/wiki/2.-vnode虚拟dom)
