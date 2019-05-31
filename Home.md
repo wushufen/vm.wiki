@@ -1,5 +1,8 @@
 # 从零实现mvvm框架，重写一个轻量的vue并兼容ie
 
+没有用到 `Object.defineProperty()` 等 `es5, es6` 特性，基于 `es3`，兼容性强，可用于需要兼容ie的项目。  
+超轻量，可考虑用于 活动页、广告投放页 等轻量的项目。
+
 项目地址： https://github.com/wusfen/vm
 
 1. [实现思路](https://github.com/wusfen/vm/wiki/1.实现思路)
