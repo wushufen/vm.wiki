@@ -1,5 +1,7 @@
 # 从零实现mvvm框架，重写一个轻量的vue并兼容ie
 
+项目地址： https://github.com/wusfen/vm
+
 1. [实现思路](https://github.com/wusfen/vm/wiki/1.实现思路)
 2. [utils 辅助函数](https://github.com/wusfen/vm/wiki/2.utils-辅助函数)
 3. [parse 解析html](https://github.com/wusfen/vm/wiki/3.parse-解析html)
